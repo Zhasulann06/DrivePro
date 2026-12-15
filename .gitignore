@@ -1,0 +1,9 @@
+.local/
+.tools/
+node_modules/
+__pycache__/
+*.log
+.env*
+.venv/
+preview.html
+preview-*.png
